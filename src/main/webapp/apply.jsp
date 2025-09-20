@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Online Recruitment Form</title>
+    <title>Online Requirement Form</title>
 </head>
 <body>
     <h2>Apply for a Job</h2>
